@@ -23,6 +23,5 @@
 -   RF8: Los administradores deben poder agregar, modificar y eliminar espacios académicos disponibles para reserva.
     
 -   RF9: Los administradores deben poder gestionar la disponibilidad de los espacios, bloqueando horarios si es necesario.
-    
 
-RF10: Los administradores deben poder generar reportes sobre la ocupación de los espacios académicos.
+-   RF10: Los administradores deben poder generar reportes sobre la ocupación de los espacios académicos.
