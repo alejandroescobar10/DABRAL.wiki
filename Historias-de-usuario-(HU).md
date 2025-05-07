@@ -40,7 +40,7 @@ Calendario interactivo:
 * Los horarios ocupados deben aparecer en rojo, los disponibles en verde.
 
 Filtros básicos:
-
+![Wireframes-Criterios de Aceptación (CA)](https://github.com/alejandroescobar10/DABRAL/wiki/Historias-de-usuario-%28HU%29/_edit)
 * Filtrar por tipo de espacio (aula/lab/auditorio).
 
 * Filtrar por capacidad mínima requerida.
@@ -48,3 +48,6 @@ Filtros básicos:
 Expansividad:
 
 * La vista debe adaptarse a dispositivos móviles y desktop.
+***
+![image](https://github.com/user-attachments/assets/064be3db-f685-4bb5-9d01-cbcf11c47876)
+
