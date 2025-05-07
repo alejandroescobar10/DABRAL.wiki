@@ -29,22 +29,22 @@ Como administrador, quiero generar reportes sobre el uso de los espacios académ
 # Criterios de Aceptación (CA)
 Visualización de espacios:
 
-El sistema debe mostrar una lista de aulas, laboratorios y auditorios disponibles.
+* El sistema debe mostrar una lista de aulas, laboratorios y auditorios disponibles.
 
-Cada espacio debe incluir: nombre, capacidad y tipo (aula/lab/auditorio).
+* Cada espacio debe incluir: nombre, capacidad y tipo (aula/lab/auditorio).
 
 Calendario interactivo:
 
-El usuario puede seleccionar una fecha y ver los horarios disponibles (ej: bloques de 1 hora).
+* El usuario puede seleccionar una fecha y ver los horarios disponibles (ej: bloques de 1 hora).
 
-Los horarios ocupados deben aparecer en rojo, los disponibles en verde.
+* Los horarios ocupados deben aparecer en rojo, los disponibles en verde.
 
 Filtros básicos:
 
-Filtrar por tipo de espacio (aula/lab/auditorio).
+* Filtrar por tipo de espacio (aula/lab/auditorio).
 
-Filtrar por capacidad mínima requerida.
+* Filtrar por capacidad mínima requerida.
 
 Expansividad:
 
-La vista debe adaptarse a dispositivos móviles y desktop.
+* La vista debe adaptarse a dispositivos móviles y desktop.
