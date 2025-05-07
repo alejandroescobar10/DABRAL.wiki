@@ -25,8 +25,8 @@ Como administrador, quiero bloquear horarios o asignar espacios de manera manual
 ### HU7: Generar reportes de ocupación
 
 Como administrador, quiero generar reportes sobre el uso de los espacios académicos, para optimizar la planificación de recursos y horarios.
-***
-Criterios de Aceptación (CA)
+###
+# Criterios de Aceptación (CA)
 Visualización de espacios:
 
 El sistema debe mostrar una lista de aulas, laboratorios y auditorios disponibles.
